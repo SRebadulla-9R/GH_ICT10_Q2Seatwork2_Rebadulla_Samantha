@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pangolin&display=swap" rel="stylesheet">
+    <title>Working with Lists</title>
+<style>
+    div {
+        color: #9ce7f7;
+        font-family: "Pangolin", cursive;
+        border-radius: 9px;
+    }
+
+    body {
+         background-color: #76cfe3;
+    }
+
+    h1 {
+        color: #2e565e;
+        font-family: "Pangolin", cursive;
+        border-radius: 9px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    label {
+        color: #4e93a0;
+        font-family: "Pangolin", cursive;
+        border-radius: 9px;
+        text-align: center; 
+        font-style: bold;
+        padding: 10px;
+    }
+    
+    input {
+        color: #2e565e;
+        font-family: "Pangolin", cursive;
+        border-radius: 9px;
+        width: 80%;
+        text-align: center;
+        
+    }
+
+    .column {
+        float: left;
+        width: 50%;
+    }
+
+    .row:after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+
+    hr {
+        background-color: #def7fc; 
+        height: 4px;
+        border: none;
+        border-radius: 5px;
+    }
+
+    form {
+        text-align: center;
+    }
+
+    button {
+        background-color: #5ab5c7;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-family: "Pangolin", cursive;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    #results {
+        margin-top: 20px;
+        padding: 20px;
+        background-color: #e0f7fa;
+        text-align: center;
+        font-size: 24px;
+    }
+</style>
+</head>
+<body>
+   
+    <py-script src="main.py"></py-script>
+
+<div id="Info">
+    <h1>Student Grade Calculator</h1>
+    
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname"><br>
+    <br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname">
+</div>
+<br>
+<hr>
+<br>
+
+<h1>Enter your grades here:</h1>
+<!-- SUBJECTS -->
+<div class="row">
+    <div class="column">
+        <label for="science">Science:</label><br><input type="text" id="science" name="science"><br><br>
+    </div>
+    <div class="column">
+        <label for="math">Mathematics:</label><br><input type="text" id="math" name="math"><br><br>
+    </div>
+</div>
+<div class="row">
+    <div class="column">
+        <label for="filipino">Filipino:</label><br><input type="text" id="filipino" name="filipino"><br><br>
+    </div>
+    <div class="column">
+        <label for="english">English:</label><br><input type="text" id="english" name="english"><br><br>
+    </div>
+</div>
+<div class="row">
+    <div class="column">
+        <label for="ss">Social Studies:</label><br><input type="text" id="ss" name="social studies"><br><br>
+    </div>
+    <div class="column">
+        <label for="ict">ICT:</label><br><input type="text" id="ict" name="ict"><br><br>
+    </div>
+</div>
+<div class="row">
+    <div class="column">
+        <label for="tle">TLE:</label><br><input type="text" id="tle" name="tle"><br><br>
+    </div>
+    <div class="column">
+        <label for="peh">PE & Health:</label><br><input type="text" id="peh" name="peh"><br><br>
+    </div>
+</div>
+<div class="row">
+    <div class="column">
+        <label for="cat">CAT:</label><br><input type="text" id="cat" name="cat"><br><br>
+    </div>
+    <div class="column">
+        <label for="MA">Music & Arts:</label><br><input type="text" id="MA" name="music"><br><br>
+    </div>
+</div>
+
+<!-- SUBMIT BUTTON -->
+<button py-onClick="calculate_gwa()">Calculate GWA</button>
+
+<div id="results">
+</div>
+
+</body>
+</html>
+
+
